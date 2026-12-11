@@ -52,7 +52,7 @@
   - [Chessworld](https://www.chessworld.net/world-chess-championship-2026.asp)
   - [365Chess](https://www.365chess.com/view/world-chess-championship-2026/)
   - [Wikipedia](https://en.wikipedia.org/wiki/World_Chess_Championship_2026)
-- Графіка `img/board.svg` — власна (символи шахових фігур Unicode).
+- Графіка `img/board.svg` – власна (символи шахових фігур Unicode).
 
 ## Ліцензія
 [MIT](LICENSE)
